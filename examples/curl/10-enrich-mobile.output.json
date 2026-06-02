@@ -1,0 +1,247 @@
+{
+    "data": {
+        "organization": {
+            "website_url": "wordpress.com",
+            "organization": "Automattic",
+            "location": {
+                "country": "US",
+                "city": "Menlo Park",
+                "state": "California",
+                "street_address": "11800 centre st",
+                "postal_code": "94025"
+            },
+            "social_links": {
+                "twitter_url": "https://twitter.com/wordpress",
+                "facebook_url": "https://www.facebook.com/wordpress",
+                "linkedin_url": "https://www.linkedin.com/company/automattic",
+                "instagram_url": null,
+                "github_url": null,
+                "youtube_url": null,
+                "pinterest_url": null,
+                "tiktok_url": null
+            },
+            "disposable": false,
+            "webmail": false,
+            "phone_number": false,
+            "industries": "Information Technology and Services",
+            "founded": "1985",
+            "company_size": "1-10",
+            "company_type": "privately held",
+            "revenue": "$100M-$250M",
+            "accept_all": false,
+            "description": "wordpress.com is a hosted blogging platform and website builder based on wordpress software, offering free and paid plans.",
+            "pattern": "{first}",
+            "total_similar": 2,
+            "keywords": [
+                "personal injury",
+                "cannabis business law",
+                "car wrecks"
+            ],
+            "ranking": 54,
+            "whois": {
+                "registrar_name": "markmonitor inc.",
+                "created_date": "2000-03-03T13:13:23+01:00",
+                "referral_url": "http://www.markmonitor.com"
+            },
+            "last_updated": "2026-04-22T02:57:33+02:00"
+        },
+        "emails": [
+            {
+                "email": "jeanneleroy@wordpress.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 26,
+                "verification": {
+                    "date": "2026-04-01T00:00:00+02:00",
+                    "status": "invalid"
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://doczz.fr/doc/1692854/support-cours-psychologie-sociale-avanc%C3%A9e",
+                        "website_url": "doczz.fr",
+                        "extracted_on": "2021-07-07T21:56:02+02:00",
+                        "last_seen_on": "2021-07-09T10:28:30+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "bayersps@wordpress.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 30,
+                "verification": {
+                    "date": "2026-04-01T00:00:00+02:00",
+                    "status": "invalid"
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://brujahrose.blogspot.com/2013/06/art-impressions-owh-blog-hop.html",
+                        "website_url": "brujahrose.blogspot.com",
+                        "extracted_on": "2025-11-08T19:31:24+01:00",
+                        "last_seen_on": "2025-12-14T02:46:13+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://kdaycreations.blogspot.com/2013/06/operation-write-home-blog-hop.html",
+                        "website_url": "kdaycreations.blogspot.com",
+                        "extracted_on": "2026-02-17T12:55:13+01:00",
+                        "last_seen_on": "2026-03-05T02:23:06+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://artimpressionsstamps.blogspot.com/2013/06/art-impressions-owh-bloghop-new-stamp.html",
+                        "website_url": "artimpressionsstamps.blogspot.com",
+                        "extracted_on": "2026-03-05T11:59:19+01:00",
+                        "last_seen_on": "2026-04-08T04:51:49+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://artimpressionsstamps.blogspot.com/2013/06/art-impressions-owh-bloghop-new-stamp.html?showComment=1371311537746",
+                        "website_url": "artimpressionsstamps.blogspot.com",
+                        "extracted_on": "2026-04-11T23:20:32+02:00",
+                        "last_seen_on": "2026-05-16T18:38:44+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://kerryischilling.blogspot.com/2013/06/art-impressions-owh-blog-hop.html",
+                        "website_url": "kerryischilling.blogspot.com",
+                        "extracted_on": "2026-05-10T06:35:26+02:00",
+                        "last_seen_on": "2026-06-02T02:10:35+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "centralasiaeconomy@wordpress.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://www.whiteenso.com/contributors-bios.html",
+                        "website_url": "www.whiteenso.com",
+                        "extracted_on": "2026-05-13T12:16:36+02:00",
+                        "last_seen_on": "2026-06-02T00:37:30+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "abifantazia@wordpress.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 26,
+                "verification": {
+                    "date": "2026-04-01T00:00:00+02:00",
+                    "status": "invalid"
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://thecosmopolitas.com/weise-hosenanzuge-liegen-jetzt-im-trend/",
+                        "website_url": "thecosmopolitas.com",
+                        "extracted_on": "2021-06-30T21:11:49+02:00",
+                        "last_seen_on": "2021-07-15T20:32:38+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "flatlandvoyeur@wordpress.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 26,
+                "verification": {
+                    "date": "2026-04-01T00:00:00+02:00",
+                    "status": "invalid"
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://afshoot.com/fujifilm-x-pro3-the-x-revolution-is-alive/",
+                        "website_url": "afshoot.com",
+                        "extracted_on": "2022-05-19T14:15:15+02:00",
+                        "last_seen_on": "2022-05-25T23:00:37+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            }
+        ]
+    },
+    "meta": {
+        "total": 8942,
+        "pageSize": 5,
+        "current": 1,
+        "total_pages": 1789,
+        "params": {
+            "domain": "wordpress.com",
+            "company": "",
+            "page": 1,
+            "limit": 5,
+            "department": null,
+            "country": null,
+            "type": "all",
+            "live": false,
+            "enrich_mobile": true,
+            "webhook_url": null
+        }
+    }
+}
